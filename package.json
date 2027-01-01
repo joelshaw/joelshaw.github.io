@@ -15,7 +15,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "predeploy": "yarn build",
+    "predeploy": "npm run build",
     "deploy": "gh-pages -d build"
   },
   "browserslist": {
